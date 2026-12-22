@@ -30,6 +30,6 @@ The live extract yields review and provisional routes. For the separate syntheti
 
 - [Architecture and trust boundaries](docs/architecture.md) · [Input contract](triage/README.md) · [Evidence manifest](evidence/manifest.csv)
 - [Results and queue](evaluation/README.md) · [Demo script and interview](docs/interview.md) · [Independent review packet](docs/peer.md)
-- [Private lab runbook](docs/live.md) · [Collection plan](detections/README.md) · [Response authority](response/record.md)
+- [Private lab runbook](docs/live.md) · [Collection plan](detections/README.md) · [Live response and authority](response/live.md)
 
 Keep private evidence outside this checkout. Only reviewed field extracts and synthetic examples belong here. See the [synthetic handoff](cases/escalation.md) for the incomplete-approval scenario.

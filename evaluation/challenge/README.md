@@ -18,7 +18,7 @@ A separate AI agent wrote [four paired families](notes.md) after commit `5d4f2cd
 
 ## Why H02 differs
 
-The [label](labels.json) expects unmatched authorization and escalation. The [input](input.json) places the event at 12:10 UTC with two minutes of uncertainty. The ticket begins at 12:11 and ends at 12:12 UTC. The possible interval from 12:08 to 12:12 overlaps the ticket. The written policy retains pending authorization and calls for a provisional notice. This avoids an unsupported unauthorized finding but still consumes lead attention. Retain the route and original score. Trusted clock evidence could resolve the overlap. No tuning or relabeling followed this challenge.
+The [label](labels.json) expects unmatched authorization and escalation. The [input](input.json) places the event at 12:10 UTC with two minutes of uncertainty. The ticket begins at 12:11 and ends at 12:12 UTC. The possible interval from 12:08 to 12:12 overlaps the ticket. The written policy retains pending authorization and calls for a provisional notice. This avoids an unsupported unauthorized finding but still consumes lead attention. Retain the route and original score. Trusted clock evidence could resolve the overlap. The custodian later confirmed that the H02 label overlooked the overlap. The implementation at 5d4f2cd already handled partial overlap. The explicit sentence in the policy guide was added after scoring at 13120ab. No tuning or relabeling followed this challenge.
 
 ## Reproduce from the checkout root
 

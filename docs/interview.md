@@ -8,7 +8,7 @@
 |---|---|---|
 | 0–15 s | Open [D05 in the development inputs](../fixtures/dev.json). Highlight E05 and the `account` field. | “The target here is soc-starter. The event describes a grant to the sudo group. A group change alone cannot tell us what the target can actually do.” |
 | 15–30 s | Point to O05 membership and the before and after access checks. | “The important change is that a previously denied operation is modeled as succeeding after the grant. That supports a grant. It still leaves a plausible explanation, scheduled maintenance.” |
-| 30–45 s | Compare the [policy outcomes](../evaluation/) for D01 and D05. | “To establish maintenance, the ticket must cover this actor, host, target, group and action at the event time. The ticket also has to be visible by the decision cutoff.” |
+| 30–45 s | Compare the [policy outcomes](../evaluation/ledger.csv) for D01 and D05. | “To establish maintenance, the ticket must cover this actor, host, target, group and action at the event time. The ticket also has to be visible by the decision cutoff.” |
 | 45–60 s | Open the [handoff](../cases/escalation.md). | “F05 shows a degraded approval feed. The policy calls for provisional notice to the lead and separate ownership of the gap. A later ticket could change the decision. The first decision stays on record.” |
 | 60–75 s | Show the [manager memo](../response/development-memo.md). | “The case remains open. A lead must approve a scoped response. An independent verifier must then check access again and confirm the support service can still read its health file under its own identity.” |
 
@@ -24,7 +24,7 @@
 
 “The baseline sends every corroborated grant for review. The revised policy can close exact maintenance. For a critical grant during an approval outage, it calls for a provisional warning to the lead and a separate source issue. That preserves urgency without asserting misuse.
 
-“Response needs its own evidence. After an approved change, another person needs to verify that unexpected access is gone and the mock support service can still read its health file. Existing sessions and other grants may still matter. These are synthetic examples. The live investigation, personal disposition and independent checks remain open.”
+“Response needs its own evidence. After an approved change, another person needs to verify that unexpected access is gone and the mock support service can still read its health file. Existing sessions and other grants may still matter. These examples are synthetic. For the live investigation, I recorded CALL-01 after reviewing the evidence summary. The grant and removal were demonstrated for the tested command. Authorization timing and independent verification remain unresolved.”
 
 ## Application limits
 
