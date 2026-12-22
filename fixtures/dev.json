@@ -1,0 +1,801 @@
+[
+  {
+    "actor": "lab-admin",
+    "host": "lab-a",
+    "account": "soc-starter",
+    "group": "sudo",
+    "action": "grant",
+    "id": "D01",
+    "source": "native",
+    "event": "E01",
+    "evidence": "O01",
+    "time": "2026-01-10T10:00:00Z",
+    "arrival": "2026-01-10T10:01:00Z",
+    "cutoffs": [
+      "2026-01-10T10:03:00Z"
+    ],
+    "before": false,
+    "after": true,
+    "member": true,
+    "result": "success",
+    "critical": true,
+    "skew": 0,
+    "health": [
+      {
+        "id": "F01",
+        "at": "2026-01-10T10:02:00Z",
+        "channel": "healthy",
+        "feed": "healthy"
+      }
+    ],
+    "approvals": [
+      {
+        "actor": "lab-admin",
+        "host": "lab-a",
+        "account": "soc-starter",
+        "group": "sudo",
+        "action": "grant",
+        "id": "T01",
+        "at": "2026-01-10T09:50:00Z",
+        "start": "2026-01-10T10:00:00Z",
+        "end": "2026-01-10T10:15:00Z"
+      }
+    ]
+  },
+  {
+    "actor": "lab-admin",
+    "host": "lab-a",
+    "account": "soc-starter",
+    "group": "sudo",
+    "action": "grant",
+    "id": "D01",
+    "source": "native",
+    "event": "E01",
+    "evidence": "O01",
+    "time": "2026-01-10T10:00:00Z",
+    "arrival": "2026-01-10T10:01:00Z",
+    "cutoffs": [
+      "2026-01-10T10:03:00Z"
+    ],
+    "before": false,
+    "after": true,
+    "member": true,
+    "result": "success",
+    "critical": true,
+    "skew": 0,
+    "health": [
+      {
+        "id": "F01",
+        "at": "2026-01-10T10:02:00Z",
+        "channel": "healthy",
+        "feed": "healthy"
+      }
+    ],
+    "approvals": [
+      {
+        "actor": "lab-admin",
+        "host": "lab-a",
+        "account": "soc-starter",
+        "group": "sudo",
+        "action": "grant",
+        "id": "T01",
+        "at": "2026-01-10T09:50:00Z",
+        "start": "2026-01-10T10:00:00Z",
+        "end": "2026-01-10T10:15:00Z"
+      }
+    ]
+  },
+  {
+    "actor": "lab-admin",
+    "host": "lab-a",
+    "account": "soc-starter",
+    "group": "sudo",
+    "action": "grant",
+    "id": "D02",
+    "source": "native",
+    "event": "E02",
+    "evidence": "O02",
+    "time": "2026-01-10T10:00:00Z",
+    "arrival": "2026-01-10T10:01:00Z",
+    "cutoffs": [
+      "2026-01-10T10:03:00Z"
+    ],
+    "before": false,
+    "after": true,
+    "member": true,
+    "result": "success",
+    "critical": true,
+    "skew": 0,
+    "health": [
+      {
+        "id": "F02",
+        "at": "2026-01-10T10:02:00Z",
+        "channel": "healthy",
+        "feed": "healthy"
+      }
+    ],
+    "approvals": []
+  },
+  {
+    "actor": "lab-admin",
+    "host": "lab-a",
+    "account": "soc-starter",
+    "group": "sudo",
+    "action": "grant",
+    "id": "D03",
+    "source": "native",
+    "event": "E03",
+    "evidence": "O03",
+    "time": "2026-01-10T10:00:00Z",
+    "arrival": "2026-01-10T10:01:00Z",
+    "cutoffs": [
+      "2026-01-10T10:03:00Z"
+    ],
+    "before": false,
+    "after": false,
+    "member": false,
+    "result": "failed",
+    "critical": true,
+    "skew": 0,
+    "health": [
+      {
+        "id": "F03",
+        "at": "2026-01-10T10:02:00Z",
+        "channel": "healthy",
+        "feed": "healthy"
+      }
+    ],
+    "approvals": []
+  },
+  {
+    "actor": "lab-admin",
+    "host": "lab-a",
+    "account": "soc-starter",
+    "group": "sudo",
+    "action": "heartbeat",
+    "id": "D04",
+    "source": "native",
+    "event": "E04",
+    "evidence": "O04",
+    "time": "2026-01-10T10:00:00Z",
+    "arrival": "2026-01-10T10:01:00Z",
+    "cutoffs": [
+      "2026-01-10T10:03:00Z"
+    ],
+    "before": null,
+    "after": null,
+    "member": null,
+    "result": "unknown",
+    "critical": true,
+    "skew": 0,
+    "health": [
+      {
+        "id": "F04",
+        "at": "2026-01-10T10:02:00Z",
+        "channel": "degraded",
+        "feed": "healthy"
+      }
+    ],
+    "approvals": [],
+    "connected": true
+  },
+  {
+    "actor": "lab-admin",
+    "host": "lab-a",
+    "account": "soc-starter",
+    "group": "sudo",
+    "action": "grant",
+    "id": "D05",
+    "source": "native",
+    "event": "E05",
+    "evidence": "O05",
+    "time": "2026-01-10T10:00:00Z",
+    "arrival": "2026-01-10T10:01:00Z",
+    "cutoffs": [
+      "2026-01-10T10:03:00Z"
+    ],
+    "before": false,
+    "after": true,
+    "member": true,
+    "result": "success",
+    "critical": true,
+    "skew": 0,
+    "health": [
+      {
+        "id": "F05",
+        "at": "2026-01-10T10:02:00Z",
+        "channel": "healthy",
+        "feed": "degraded"
+      }
+    ],
+    "approvals": []
+  },
+  {
+    "actor": "lab-admin",
+    "host": "lab-a",
+    "account": "soc-starter",
+    "group": "sudo",
+    "action": "grant",
+    "id": "D06",
+    "source": "native",
+    "event": "E06",
+    "evidence": "O06",
+    "time": "2026-01-10T10:00:00Z",
+    "arrival": "2026-01-10T10:01:00Z",
+    "cutoffs": [
+      "2026-01-10T10:03:00Z"
+    ],
+    "before": false,
+    "after": true,
+    "member": true,
+    "result": "success",
+    "critical": true,
+    "skew": 0,
+    "health": [
+      {
+        "id": "F06",
+        "at": "2026-01-10T10:02:00Z",
+        "channel": "healthy",
+        "feed": "healthy"
+      }
+    ],
+    "approvals": [
+      {
+        "actor": "other",
+        "host": "lab-a",
+        "account": "soc-starter",
+        "group": "sudo",
+        "action": "grant",
+        "id": "T06",
+        "at": "2026-01-10T09:50:00Z",
+        "start": "2026-01-10T10:00:00Z",
+        "end": "2026-01-10T10:15:00Z"
+      }
+    ]
+  },
+  {
+    "actor": "lab-admin",
+    "host": "lab-a",
+    "account": "soc-starter",
+    "group": "sudo",
+    "action": "grant",
+    "id": "D07",
+    "source": "native",
+    "event": "E07",
+    "evidence": "O07",
+    "time": "2026-01-10T10:00:00Z",
+    "arrival": "2026-01-10T10:01:00Z",
+    "cutoffs": [
+      "2026-01-10T10:03:00Z"
+    ],
+    "before": false,
+    "after": true,
+    "member": true,
+    "result": "success",
+    "critical": true,
+    "skew": 0,
+    "health": [
+      {
+        "id": "F07",
+        "at": "2026-01-10T10:02:00Z",
+        "channel": "healthy",
+        "feed": "healthy"
+      }
+    ],
+    "approvals": [
+      {
+        "actor": "lab-admin",
+        "host": "other",
+        "account": "soc-starter",
+        "group": "sudo",
+        "action": "grant",
+        "id": "T07",
+        "at": "2026-01-10T09:50:00Z",
+        "start": "2026-01-10T10:00:00Z",
+        "end": "2026-01-10T10:15:00Z"
+      }
+    ]
+  },
+  {
+    "actor": "lab-admin",
+    "host": "lab-a",
+    "account": "soc-starter",
+    "group": "sudo",
+    "action": "grant",
+    "id": "D08",
+    "source": "native",
+    "event": "E08",
+    "evidence": "O08",
+    "time": "2026-01-10T10:00:00Z",
+    "arrival": "2026-01-10T10:01:00Z",
+    "cutoffs": [
+      "2026-01-10T10:03:00Z"
+    ],
+    "before": false,
+    "after": true,
+    "member": true,
+    "result": "success",
+    "critical": true,
+    "skew": 0,
+    "health": [
+      {
+        "id": "F08",
+        "at": "2026-01-10T10:02:00Z",
+        "channel": "healthy",
+        "feed": "healthy"
+      }
+    ],
+    "approvals": [
+      {
+        "actor": "lab-admin",
+        "host": "lab-a",
+        "account": "other",
+        "group": "sudo",
+        "action": "grant",
+        "id": "T08",
+        "at": "2026-01-10T09:50:00Z",
+        "start": "2026-01-10T10:00:00Z",
+        "end": "2026-01-10T10:15:00Z"
+      }
+    ]
+  },
+  {
+    "actor": "lab-admin",
+    "host": "lab-a",
+    "account": "soc-starter",
+    "group": "sudo",
+    "action": "grant",
+    "id": "D09",
+    "source": "native",
+    "event": "E09",
+    "evidence": "O09",
+    "time": "2026-01-10T10:00:00Z",
+    "arrival": "2026-01-10T10:01:00Z",
+    "cutoffs": [
+      "2026-01-10T10:03:00Z"
+    ],
+    "before": false,
+    "after": true,
+    "member": true,
+    "result": "success",
+    "critical": true,
+    "skew": 0,
+    "health": [
+      {
+        "id": "F09",
+        "at": "2026-01-10T10:02:00Z",
+        "channel": "healthy",
+        "feed": "healthy"
+      }
+    ],
+    "approvals": [
+      {
+        "actor": "lab-admin",
+        "host": "lab-a",
+        "account": "soc-starter",
+        "group": "other",
+        "action": "grant",
+        "id": "T09",
+        "at": "2026-01-10T09:50:00Z",
+        "start": "2026-01-10T10:00:00Z",
+        "end": "2026-01-10T10:15:00Z"
+      }
+    ]
+  },
+  {
+    "actor": "lab-admin",
+    "host": "lab-a",
+    "account": "soc-starter",
+    "group": "sudo",
+    "action": "grant",
+    "id": "D10",
+    "source": "native",
+    "event": "E10",
+    "evidence": "O10",
+    "time": "2026-01-10T10:00:00Z",
+    "arrival": "2026-01-10T10:01:00Z",
+    "cutoffs": [
+      "2026-01-10T10:03:00Z"
+    ],
+    "before": false,
+    "after": true,
+    "member": true,
+    "result": "success",
+    "critical": true,
+    "skew": 0,
+    "health": [
+      {
+        "id": "F10",
+        "at": "2026-01-10T10:02:00Z",
+        "channel": "healthy",
+        "feed": "healthy"
+      }
+    ],
+    "approvals": [
+      {
+        "actor": "lab-admin",
+        "host": "lab-a",
+        "account": "soc-starter",
+        "group": "sudo",
+        "action": "other",
+        "id": "T10",
+        "at": "2026-01-10T09:50:00Z",
+        "start": "2026-01-10T10:00:00Z",
+        "end": "2026-01-10T10:15:00Z"
+      }
+    ]
+  },
+  {
+    "actor": "lab-admin",
+    "host": "lab-a",
+    "account": "soc-starter",
+    "group": "sudo",
+    "action": "grant",
+    "id": "D11",
+    "source": "native",
+    "event": "E11",
+    "evidence": "O11",
+    "time": "2026-01-10T10:00:00Z",
+    "arrival": "2026-01-10T10:01:00Z",
+    "cutoffs": [
+      "2026-01-10T10:03:00Z"
+    ],
+    "before": false,
+    "after": true,
+    "member": true,
+    "result": "success",
+    "critical": true,
+    "skew": 0,
+    "health": [
+      {
+        "id": "F11",
+        "at": "2026-01-10T10:02:00Z",
+        "channel": "healthy",
+        "feed": "healthy"
+      }
+    ],
+    "approvals": [
+      {
+        "actor": "lab-admin",
+        "host": "lab-a",
+        "account": "soc-starter",
+        "group": "sudo",
+        "action": "grant",
+        "id": "T11",
+        "at": "2026-01-10T09:50:00Z",
+        "start": "2026-01-10T09:00:00Z",
+        "end": "2026-01-10T09:59:00Z"
+      }
+    ]
+  },
+  {
+    "actor": "lab-admin",
+    "host": "lab-a",
+    "account": "soc-starter",
+    "group": "sudo",
+    "action": "grant",
+    "id": "D12",
+    "source": "native",
+    "event": "E12",
+    "evidence": "O12",
+    "time": "2026-01-10T10:00:00Z",
+    "arrival": "2026-01-10T10:01:00Z",
+    "cutoffs": [
+      "2026-01-10T10:03:00Z"
+    ],
+    "before": false,
+    "after": true,
+    "member": true,
+    "result": "success",
+    "critical": true,
+    "skew": 1,
+    "health": [
+      {
+        "id": "F12",
+        "at": "2026-01-10T10:02:00Z",
+        "channel": "healthy",
+        "feed": "healthy"
+      }
+    ],
+    "approvals": [
+      {
+        "actor": "lab-admin",
+        "host": "lab-a",
+        "account": "soc-starter",
+        "group": "sudo",
+        "action": "grant",
+        "id": "T12",
+        "at": "2026-01-10T09:50:00Z",
+        "start": "2026-01-10T10:00:00Z",
+        "end": "2026-01-10T10:15:00Z"
+      }
+    ]
+  },
+  {
+    "actor": "lab-admin",
+    "host": "lab-a",
+    "account": "soc-starter",
+    "group": "sudo",
+    "action": "grant",
+    "id": "D13",
+    "source": "native",
+    "event": "E13",
+    "evidence": "O13",
+    "time": "2026-01-10T10:00:00Z",
+    "arrival": "2026-01-10T10:01:00Z",
+    "cutoffs": [
+      "2026-01-10T10:03:00Z"
+    ],
+    "before": false,
+    "after": false,
+    "member": true,
+    "result": "success",
+    "critical": true,
+    "skew": 0,
+    "health": [
+      {
+        "id": "F13",
+        "at": "2026-01-10T10:02:00Z",
+        "channel": "healthy",
+        "feed": "healthy"
+      }
+    ],
+    "approvals": [
+      {
+        "actor": "lab-admin",
+        "host": "lab-a",
+        "account": "soc-starter",
+        "group": "sudo",
+        "action": "grant",
+        "id": "T13",
+        "at": "2026-01-10T09:50:00Z",
+        "start": "2026-01-10T10:00:00Z",
+        "end": "2026-01-10T10:15:00Z"
+      }
+    ]
+  },
+  {
+    "actor": "lab-admin",
+    "host": "lab-a",
+    "account": "soc-starter",
+    "group": "sudo",
+    "action": "grant",
+    "id": "D14",
+    "source": "native",
+    "event": "E14",
+    "evidence": "O14",
+    "time": "2026-01-10T10:00:00Z",
+    "arrival": "2026-01-10T10:01:00Z",
+    "cutoffs": [
+      "2026-01-10T10:03:00Z",
+      "2026-01-10T10:07:00Z"
+    ],
+    "before": false,
+    "after": true,
+    "member": true,
+    "result": "success",
+    "critical": true,
+    "skew": 0,
+    "health": [
+      {
+        "id": "F14",
+        "at": "2026-01-10T10:02:00Z",
+        "channel": "healthy",
+        "feed": "healthy"
+      }
+    ],
+    "approvals": [
+      {
+        "actor": "lab-admin",
+        "host": "lab-a",
+        "account": "soc-starter",
+        "group": "sudo",
+        "action": "grant",
+        "id": "T14",
+        "at": "2026-01-10T10:06:00Z",
+        "start": "2026-01-10T10:00:00Z",
+        "end": "2026-01-10T10:15:00Z"
+      }
+    ]
+  },
+  {
+    "actor": "lab-admin",
+    "host": "lab-a",
+    "account": "soc-starter",
+    "group": "sudo",
+    "action": "heartbeat",
+    "id": "D15",
+    "source": "native",
+    "event": "E15",
+    "evidence": "O15",
+    "time": "2026-01-10T10:00:00Z",
+    "arrival": "2026-01-10T10:01:00Z",
+    "cutoffs": [
+      "2026-01-10T10:03:00Z",
+      "2026-01-10T10:07:00Z"
+    ],
+    "before": null,
+    "after": null,
+    "member": null,
+    "result": "unknown",
+    "critical": true,
+    "skew": 0,
+    "health": [
+      {
+        "id": "R15",
+        "at": "2026-01-10T10:06:00Z",
+        "channel": "healthy",
+        "feed": "healthy"
+      },
+      {
+        "id": "F15",
+        "at": "2026-01-10T10:02:00Z",
+        "channel": "degraded",
+        "feed": "healthy"
+      }
+    ],
+    "approvals": [],
+    "connected": true
+  },
+  {
+    "actor": "lab-admin",
+    "host": "lab-a",
+    "account": "soc-starter",
+    "group": "sudo",
+    "action": "grant",
+    "id": "D16",
+    "source": "native",
+    "event": "E16",
+    "evidence": "O16",
+    "time": "2026-01-10T10:00:00Z",
+    "arrival": "2026-01-10T10:01:00Z",
+    "cutoffs": [
+      "2026-01-10T10:03:00Z"
+    ],
+    "before": false,
+    "after": true,
+    "member": true,
+    "result": "success",
+    "critical": true,
+    "skew": 0,
+    "health": [
+      {
+        "id": "F16",
+        "at": "2026-01-10T10:02:00Z",
+        "channel": "healthy",
+        "feed": "healthy"
+      }
+    ],
+    "approvals": [
+      {
+        "actor": "lab-admin",
+        "host": "lab-a",
+        "account": "soc-starter",
+        "group": "sudo",
+        "action": "grant",
+        "id": "T16",
+        "at": "2026-01-10T09:50:00Z",
+        "start": "2026-01-10T10:00:00Z",
+        "end": "invalid"
+      }
+    ]
+  },
+  {
+    "actor": "lab-admin",
+    "host": "lab-a",
+    "account": "soc-starter",
+    "group": "sudo",
+    "action": "heartbeat",
+    "id": "D17",
+    "source": "native",
+    "event": "E17",
+    "evidence": "O17",
+    "time": "2026-01-10T10:00:00Z",
+    "arrival": "2026-01-10T10:01:00Z",
+    "cutoffs": [
+      "2026-01-10T10:03:00Z"
+    ],
+    "before": null,
+    "after": null,
+    "member": null,
+    "result": "unknown",
+    "critical": true,
+    "skew": 0,
+    "health": [
+      {
+        "id": "F17",
+        "at": "2026-01-10T10:02:00Z",
+        "channel": "healthy",
+        "feed": "healthy"
+      }
+    ],
+    "approvals": [],
+    "connected": true
+  },
+  {
+    "actor": "lab-admin",
+    "host": "lab-a",
+    "account": "soc-starter",
+    "group": "sudo",
+    "action": "grant",
+    "id": "D18",
+    "source": "native",
+    "event": "E18",
+    "evidence": "O18",
+    "time": "2026-01-10T10:00:00Z",
+    "arrival": "2026-01-10T10:01:00Z",
+    "cutoffs": [
+      "2026-01-10T10:03:00Z"
+    ],
+    "before": false,
+    "after": true,
+    "member": true,
+    "result": "success",
+    "critical": true,
+    "skew": 0,
+    "health": [
+      {
+        "id": "F18",
+        "at": "2026-01-10T10:02:00Z",
+        "channel": "healthy",
+        "feed": "healthy"
+      }
+    ],
+    "approvals": [
+      {
+        "actor": "lab-admin",
+        "host": "lab-a",
+        "account": "soc-starter",
+        "group": "sudo",
+        "action": "grant",
+        "id": "T18",
+        "at": "2026-01-10T09:50:00Z",
+        "start": "2026-01-10T10:00:00Z",
+        "end": "2026-01-10T10:15:00Z"
+      }
+    ]
+  },
+  {
+    "actor": "other",
+    "host": "lab-a",
+    "account": "soc-starter",
+    "group": "sudo",
+    "action": "grant",
+    "id": "D18",
+    "source": "native",
+    "event": "E18",
+    "evidence": "O18",
+    "time": "2026-01-10T10:00:00Z",
+    "arrival": "2026-01-10T10:01:00Z",
+    "cutoffs": [
+      "2026-01-10T10:03:00Z"
+    ],
+    "before": false,
+    "after": true,
+    "member": true,
+    "result": "success",
+    "critical": true,
+    "skew": 0,
+    "health": [
+      {
+        "id": "F18",
+        "at": "2026-01-10T10:02:00Z",
+        "channel": "healthy",
+        "feed": "healthy"
+      }
+    ],
+    "approvals": [
+      {
+        "actor": "lab-admin",
+        "host": "lab-a",
+        "account": "soc-starter",
+        "group": "sudo",
+        "action": "grant",
+        "id": "T18",
+        "at": "2026-01-10T09:50:00Z",
+        "start": "2026-01-10T10:00:00Z",
+        "end": "2026-01-10T10:15:00Z"
+      }
+    ]
+  }
+]

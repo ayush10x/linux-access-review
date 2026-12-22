@@ -1,0 +1,13 @@
+*
+!*/
+!*.md
+!*.py
+!fixtures/dev.json
+!fixtures/labels.json
+!fixtures/lock.json
+!evaluation/results.json
+!evaluation/ledger.csv
+!evidence/manifest.csv
+!detections/*.xml
+!.gitignore
+!LICENSE

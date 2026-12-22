@@ -1,0 +1,164 @@
+{
+  "D01": {
+    "kind": "exact",
+    "effective": "yes",
+    "authorization": "approved",
+    "baseline": "review",
+    "revised": "close",
+    "actionable": false,
+    "adjudicable": true
+  },
+  "D02": {
+    "kind": "absent",
+    "effective": "yes",
+    "authorization": "unmatched",
+    "baseline": "review",
+    "revised": "escalate",
+    "actionable": true,
+    "adjudicable": true
+  },
+  "D03": {
+    "kind": "failed",
+    "effective": "no",
+    "authorization": "na",
+    "baseline": "attempt",
+    "revised": "attempt",
+    "actionable": false,
+    "adjudicable": true
+  },
+  "D04": {
+    "kind": "silent",
+    "effective": "unknown",
+    "authorization": "na",
+    "baseline": "gap",
+    "revised": "gap",
+    "actionable": false,
+    "adjudicable": false
+  },
+  "D05": {
+    "kind": "outage",
+    "effective": "yes",
+    "authorization": "pending",
+    "baseline": "review",
+    "revised": "provisional",
+    "actionable": true,
+    "adjudicable": true
+  },
+  "D06": {
+    "kind": "actor",
+    "effective": "yes",
+    "authorization": "unmatched",
+    "baseline": "review",
+    "revised": "escalate",
+    "actionable": true,
+    "adjudicable": true
+  },
+  "D07": {
+    "kind": "host",
+    "effective": "yes",
+    "authorization": "unmatched",
+    "baseline": "review",
+    "revised": "escalate",
+    "actionable": true,
+    "adjudicable": true
+  },
+  "D08": {
+    "kind": "account",
+    "effective": "yes",
+    "authorization": "unmatched",
+    "baseline": "review",
+    "revised": "escalate",
+    "actionable": true,
+    "adjudicable": true
+  },
+  "D09": {
+    "kind": "group",
+    "effective": "yes",
+    "authorization": "unmatched",
+    "baseline": "review",
+    "revised": "escalate",
+    "actionable": true,
+    "adjudicable": true
+  },
+  "D10": {
+    "kind": "action",
+    "effective": "yes",
+    "authorization": "unmatched",
+    "baseline": "review",
+    "revised": "escalate",
+    "actionable": true,
+    "adjudicable": true
+  },
+  "D11": {
+    "kind": "expired",
+    "effective": "yes",
+    "authorization": "unmatched",
+    "baseline": "review",
+    "revised": "escalate",
+    "actionable": true,
+    "adjudicable": true
+  },
+  "D12": {
+    "kind": "skew",
+    "effective": "yes",
+    "authorization": "pending",
+    "baseline": "review",
+    "revised": "provisional",
+    "actionable": true,
+    "adjudicable": true
+  },
+  "D13": {
+    "kind": "conflict",
+    "effective": "unknown",
+    "authorization": "na",
+    "baseline": "investigate",
+    "revised": "investigate",
+    "actionable": false,
+    "adjudicable": false
+  },
+  "D14": {
+    "kind": "late",
+    "effective": "yes",
+    "authorization": "approved",
+    "baseline": "review",
+    "revised": "close",
+    "actionable": false,
+    "adjudicable": true
+  },
+  "D15": {
+    "kind": "recovery",
+    "effective": "unknown",
+    "authorization": "na",
+    "baseline": "quiet",
+    "revised": "quiet",
+    "actionable": false,
+    "adjudicable": false
+  },
+  "D16": {
+    "kind": "malformed",
+    "effective": "yes",
+    "authorization": "pending",
+    "baseline": "review",
+    "revised": "provisional",
+    "actionable": true,
+    "adjudicable": true
+  },
+  "D17": {
+    "kind": "quiet",
+    "effective": "unknown",
+    "authorization": "na",
+    "baseline": "quiet",
+    "revised": "quiet",
+    "actionable": false,
+    "adjudicable": false
+  },
+  "D18": {
+    "kind": "collision",
+    "effective": "unknown",
+    "authorization": "na",
+    "baseline": "investigate",
+    "revised": "investigate",
+    "actionable": false,
+    "adjudicable": false
+  }
+}
