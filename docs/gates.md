@@ -23,3 +23,7 @@
 | Security manager | High, notice could be mistaken for authority | Reviewer confirmed separate lead, operator, verifier and risk gates. Failed service or missing access proof keeps case open. |
 
 No agent review counts as independent human verification. No recording or résumé result has been issued.
+
+## Evidence provenance
+
+Local implementation commit c3f2d88 contains the live extracts, analyst verdict, response, paired replay and sealed runner. The marker omission tests signal freshness only. A follow-up non-interactive test after lock required a password, as recorded in [verification](verification.md). Independent verification remains pending. The guest was shut down cleanly after checking the target lock, removed membership, service and Wazuh components. The previous development repository is unchanged. Test the final public links only after the complete candidate is authorized for upload.

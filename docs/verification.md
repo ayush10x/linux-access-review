@@ -8,3 +8,7 @@
 4. Return one sanitized R01 packet with verification IDs V-ACCESS and V-SERVICE, UTC, methods, independent role, results, discrepancy and any missing evidence. Escalate failed or indeterminate checks. A later spot check cannot establish uninterrupted service during the original run.
 
 The human coordinator should arrange the [separate blind exercises](peer.md). Do not give the blind reader this answer key or the evaluation labels.
+
+### Locked account limitation
+
+At 18:44:40 guest UTC the operating agent rehearsed the non-interactive probe after account lock. It requested a password and exited 1. This is inconclusive for effective privilege. A separate policy listing denied sudo and the service read returned OK. Preserve this distinction. A reviewer can inspect the original evidence now. To witness an authenticated fresh test, arrange a separately authorized supervised exercise with the operator. Do not reuse the original disposable credential.
