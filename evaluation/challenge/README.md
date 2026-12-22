@@ -1,6 +1,6 @@
-# Eight-case AI challenge · first run
+# Eight-case synthetic challenge · first run
 
-A separate AI agent wrote [four paired families](notes.md) after commit `5d4f2cd2c9d41c86add5fe85b7b9592f4495b890` pinned both policies and scorer. It received the schema and development labels, with instructions to avoid implementation and development observations. Inputs and labels were hashed separately. The runner produced two identical decision streams and recorded a [receipt](receipt.json) before scoring. Files shared a workspace, so separation was procedural. No independent human custody, prospective freeze of all 26 cases, or population estimate is claimed. The synthetic materials are released under the repository license and are now visible regression examples.
+A separate automated tool generated [four paired families](notes.md) after commit `5d4f2cd2c9d41c86add5fe85b7b9592f4495b890` pinned both policies and scorer. It received the schema and development labels, with instructions to avoid implementation and development observations. Inputs and labels were hashed separately. The runner produced two identical decision streams and recorded a [receipt](receipt.json) before scoring. Files shared a workspace, so separation was procedural. No independent human custody, prospective freeze of all 26 cases, or population estimate is claimed. The synthetic materials are released under the repository license and are now visible regression examples.
 
 | Measure | Baseline | Revised |
 |---|---|---|

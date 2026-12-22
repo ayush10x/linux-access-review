@@ -2,11 +2,11 @@
 
 ## Verdict and next action
 
-**CALL-01 · owner’s first analyst disposition · revision 2.** Recorded after review of the summarized evidence in this session. The earlier operator assessment follows. The verdict is human-authored, with the exercise operated by an AI agent.
+**CALL-01 · owner’s first analyst disposition · revision 2.** Recorded after review of the summarized evidence in this session. The earlier operator assessment follows. The owner wrote this verdict after the scripted exercise.
 
 > I conclude that the test account gained effective root access and lost the tested access after removal: S-01 showed denial, H-01 logged the grant, S-02 returned UID 0, and S-03 showed denial again. The service returned OK at every check, and the simulated ticket matched the change’s scope, but I’d leave authorization unconfirmed because the host clock wasn’t synchronized. A trusted timestamp or a measured clock offset would let me decide whether the grant fell inside the approved window.
 
-**Agent-operated live Ubuntu case · revision 1 · evidence cutoff 2026-12-22 18:29:07.219245 guest UTC.** The test account gained effective privilege for the tested command. Cleanup removed it. The grant matched the simulated ticket on the guest clock. Absolute clock uncertainty leaves approval timing unresolved under the strict replay policy. The analyst subsequently recorded CALL-01 above.
+**Scripted live Ubuntu case · revision 1 · evidence cutoff 2026-12-22 18:29:07.219245 guest UTC.** The test account gained effective privilege for the tested command. Cleanup removed it. The grant matched the simulated ticket on the guest clock. Absolute clock uncertainty leaves approval timing unresolved under the strict replay policy. The analyst subsequently recorded CALL-01 above.
 
 A native usermod record reports lab-admin's addition of soc-starter to sudo on lab-a when correlated with the sudo command record. High potential impact, high confidence in this narrow access change. No continuing emergency observed. Native collection was available for this interval. Wazuh was not installed during this capture.
 

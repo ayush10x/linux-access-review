@@ -25,7 +25,7 @@ def rehearse(record, cutoff):
                 overdue.append(end)
         elif actual > limit:
             overdue.append(end)
-    for field in ('approved_response', 'executed', 'verified_denial', 'service_ok',
+    for field in ('approved_response', 'executed', 'explicit_denial', 'service_ok',
                   'activity_explained', 'risk_disposition', 'source_recovered'):
         if record.get(field) is not True:
             pending.append(field)

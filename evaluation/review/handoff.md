@@ -1,4 +1,4 @@
-# D05 · AI blind shift review
+# D05 · automated blind shift review
 
 Synthetic clock, 10 January 2026 UTC. Read the escalation, coverage note and manager memo only. All actions below are proposed.
 

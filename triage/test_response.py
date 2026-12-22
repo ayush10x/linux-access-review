@@ -12,13 +12,13 @@ class Response(unittest.TestCase):
         self.r = dict(corroboration=at(3), recognition=at(3), notice=at(8),
                       assignment=at(10), recheck=at(33), ack=at(12),
                       lead='lead', source_owner='sol', operator='op', verifier='peer',
-                      approved_response=True, executed=True, verified_denial=True,
+                      approved_response=True, executed=True, explicit_denial=True,
                       service_ok=True, activity_explained=True, risk_disposition=True,
                       source_recovered=True)
 
     def test_service_failure(self):
         self.assertEqual(rehearse(self.r, at(35))['blockers'], [])
-        for field in ('verified_denial','service_ok','source_recovered','risk_disposition'):
+        for field in ('explicit_denial','service_ok','source_recovered','risk_disposition'):
             self.assertEqual(rehearse(dict(self.r, **{field:False}), at(35))['state'],'open')
 
     def test_independence(self):

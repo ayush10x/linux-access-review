@@ -14,7 +14,7 @@ Give a different analyst only the [escalation packet](../cases/escalation.md) an
 
 1. Record the agreed full commit and runtime. Clone the public repository into an empty directory, check out that commit with `git checkout --detach <commit>`, then record `git rev-parse HEAD` and confirm `git status --porcelain` is empty.
 2. Follow the [README replay steps](../README.md) unchanged. Record the commands, actual input SHA-256, exit codes and evidence IDs for D05. Run `python3 smoke.py` and `python3 -m triage fixtures/dev.json ../peer-known` with a fresh output path. Check that E05 and O05 support provisional routing and authorization stays pending. Compare both routes and decision history with the published development result. Record discrepancies even if the final route agrees.
-3. For the unseen exercise, wait for the coordinator to pin the sensor, policies, scoring rules and scorer. An independent custodian keeps the scenario family and labels out of development and AI review. Commit to separate input and label hashes before release. Use only permitted synthetic data. Run the pinned replay on the input alone in two new output directories. Preserve and hash both decision files before obtaining the labels. Stop and report any mismatch. Then check the label hash, run the pinned scorer and retain the original ledger. Report this separately from the known case. A single peer challenge cannot establish holdout performance.
+3. For the unseen exercise, wait for the coordinator to pin the sensor, policies, scoring rules and scorer. An independent custodian keeps the scenario family and labels out of development and automated review. Commit to separate input and label hashes before release. Use only permitted synthetic data. Run the pinned replay on the input alone in two new output directories. Preserve and hash both decision files before obtaining the labels. Stop and report any mismatch. Then check the label hash, run the pinned scorer and retain the original ledger. Report this separately from the known case. A single peer challenge cannot establish holdout performance.
 4. Challenge one inference. Cite an alternative, the evidence that could distinguish it, and the original decision ID. Have the analyst record a retained or amended decision with a reason. Rerun on the original inputs and record any new commit and changes. Keep the first result intact.
 
 Return only sanitized observations. Exclude screenshots of account pages, terminal prompts, machine names, addresses, credentials and raw logs.
@@ -33,7 +33,7 @@ Copy once per check. Every row is pending until the coordinator links the eviden
 | Retain or amend, justification, repair owner and due UTC | Pending analyst at debrief |
 | Rerun commit, result, evidence link and resolution | Pending coordinator before release |
 
-Use “not applicable” for unrelated fields. A self-run or AI review belongs in a separate record. Recheck affected gates when the candidate changes.
+Use “not applicable” for unrelated fields. A self-run or automated review belongs in a separate record. Recheck affected gates when the candidate changes.
 
 ## Sealed execution without publication
 

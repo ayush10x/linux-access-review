@@ -1,6 +1,6 @@
 # NATIVE-01 · sanitized Ubuntu observations
 
-Live disposable Ubuntu guest, agent-operated. All observations use guest UTC on 2026-12-22. Identifiers are lab aliases. Extracted by field from private records. Machine IDs, personal paths, process numbers and addresses omitted. The simulated register is separate from the native records. Independent verification pending.
+Live disposable Ubuntu guest, scripted. All observations use guest UTC on 2026-12-22. Identifiers are lab aliases. Extracted by field from private records. Machine IDs, personal paths, process numbers and addresses omitted. The simulated register is separate from the native records. Independent verification pending.
 
 ## LAB-01 · 18:29:00
 

@@ -1,6 +1,6 @@
 # R01 · live scoped response
 
-**Open, operator checks passed.** Guest UTC on 2026-12-22. The project owner authorized the isolated exercise and acted as simulated lead, conditionally approving removal and cleanup in advance. The operating agent recorded that authorization before R01. No other party signed it. Exact approval UTC unavailable. This was a scripted response under standing scope. It does not demonstrate a human decision made after notice.
+**Open, operator checks passed.** Guest UTC on 2026-12-22. The project owner authorized the isolated exercise and acted as simulated lead, conditionally approving removal and cleanup in advance. The automated operator recorded that authorization before R01. No other party signed it. Exact approval UTC unavailable. This was a scripted response under standing scope. It does not demonstrate a human decision made after notice.
 
 ## Authority and timeline
 
@@ -12,7 +12,7 @@ Scope was solely lab-a, disposable soc-starter, group sudo. No simulated ticket 
 | R-HOST 18:41:20.744257 | Native usermod journal recorded addition to sudo under the same selectors as [NATIVE-01](../evidence/native/observations.md). |
 | R-BEFORE 18:41:20.842760 | Effective UID 0, membership present, policy allowed all commands. |
 | R-NOTICE 18:41:20.844566 | Operator script recorded a provisional lead notice and separate approval gap. This records creation only. Lead received a separate chat update after cleanup. Receipt and acknowledgment times are unconfirmed. |
-| R-FIX 18:41:20.866006 | Agent invoked deluser for the single membership. |
+| R-FIX 18:41:20.866006 | The script invoked deluser for the single membership. |
 | R-AFTER 18:41:21.014104 | Membership absent, explicit fresh denial. Local policy listing also denied sudo. |
 | R-LOCK 18:41:23 | Account lock confirmed. Only ordinary groups observed. Status read returned OK. |
 

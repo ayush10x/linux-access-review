@@ -24,7 +24,7 @@ Use the [same tests](../docs/live.md#observation-protocol) before and after. Eac
 
 ## Residual risk
 
-The analyst reviews from 15 minutes before the grant through final verification. Record actual bounds, clock skew and collection gaps. Mark each line verified or unresolved with evidence IDs.
+The analyst reviews from 15 minutes before the grant through final verification. Record actual bounds, clock skew and collection gaps. Mark each line checked or unresolved with evidence IDs.
 
 * Prior sessions and long-running processes may retain permissions. Review the session inventory before and after.
 * Other memberships or direct policy grants may still permit the tested action. Compare the local entitlement policy with the fresh probe.

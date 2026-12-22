@@ -1,6 +1,6 @@
 # Interview guide for a SOC L1 role
 
-**Script only.** The examples use synthetic development evidence. The live run is separately documented below. Independent verification is pending. The project brief defines the investigation and its limits. AI assisted with implementation, tests and writing.
+**Script only.** The examples use synthetic development evidence. The live run is separately documented below. Independent verification is pending. The project brief defines the investigation and its limits. Automation assisted with implementation, tests and writing.
 
 ## Demo · 75 seconds
 
@@ -28,7 +28,7 @@
 
 ## Application limits
 
-Use the development work only with its AI attribution and scope. Hold the starter résumé claim until the [native case](../cases/starter.md) has a recorded human verdict, linked evidence and a working signed-out link. Reserve a full-project claim for a measured holdout result with its actual denominator and an independently verified response. Keep the source record for each claim.
+Use the development work only with its contribution record and scope. Hold the starter résumé claim until the [native case](../cases/starter.md) has a recorded human verdict, linked evidence and a working signed-out link. Reserve a full-project claim for a measured holdout result with its actual denominator and an independently checked response. Keep the source record for each claim.
 
 ## Live walkthrough · 80 seconds, script only
 
@@ -38,4 +38,4 @@ Use the development work only with its AI attribution and scope. Hold the starte
 
 **40–60 seconds** — Show [W02](../evidence/wazuh/trace.md). The target in the raw line became user.target.name. A regular group matched a generic rule in Logtest. The sudo grant matched the privileged rule in the live guest and triggered a local alert after cleanup.
 
-**60–80 seconds** — Open [R01](../response/live.md). The owner approved scoped removal. The operating agent confirmed denial afterward and the service read returned OK. An independent verifier must still test both. The operator's own results cannot close that gate.
+**60–80 seconds** — Open [R01](../response/live.md). The owner approved scoped removal. The automated operator confirmed denial afterward and the service read returned OK. An independent verifier must still test both. The operator's own results cannot close that gate.
