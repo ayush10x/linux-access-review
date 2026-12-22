@@ -1,0 +1,5 @@
+<!-- Candidate fragment only. Inspect existing collection before considering changes. -->
+<localfile>
+  <location>journald</location>
+  <log_format>journald</log_format>
+</localfile>
