@@ -40,3 +40,17 @@ with tempfile.TemporaryDirectory() as temp:
     for p in ('baseline','revised'):
         check(json.loads((out/'results.json').read_text())[p]['route_hits']==18,p)
 print('PASS | 18 cases | D05 provisional | byte-identical replay')
+
+# Verify the sanitized live extract separately from the development denominator.
+import csv
+with Path('evidence/manifest.csv').open(newline='') as f:
+    for item in csv.DictReader(f):
+        check(sha(Path(item['path'])) == item['sha256'], 'manifest mismatch '+item['evidence'])
+with tempfile.TemporaryDirectory() as temp:
+    dest = Path(temp)/'w02'
+    subprocess.run([sys.executable,'-m','triage','evidence/wazuh/w02.json',dest],check=True)
+    trace = json.loads((dest/'cases.json').read_text())
+    check(len(trace)==2 and all(r['account']=='soc-starter' and r['effective']=='yes'
+                                and r['event']=='H-02b' for r in trace),'W02 evidence')
+    check({r['policy']:r['route'] for r in trace} == {'baseline':'review','revised':'provisional'},'W02 route')
+print('PASS | evidence hashes and W02 live extract')

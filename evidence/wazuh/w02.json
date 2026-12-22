@@ -1,0 +1,26 @@
+[
+  {
+    "id": "W02",
+    "host": "lab-a",
+    "source": "journald",
+    "event": "H-02b",
+    "evidence": "O-02b",
+    "actor": "lab-admin",
+    "account": "soc-starter",
+    "group": "sudo",
+    "action": "grant",
+    "time": "2026-12-22T18:36:49.608392Z",
+    "arrival": "2026-12-22T18:38:35Z",
+    "skew": null,
+    "cutoffs": ["2026-12-22T18:38:35Z"],
+    "before": false,
+    "after": true,
+    "member": true,
+    "result": "success",
+    "critical": true,
+    "health": [{"id":"A-02","at":"2026-12-22T18:38:26.415Z","channel":"healthy","feed":"unknown"}],
+    "approvals": [
+      {"id":"CHG-W02","at":"2026-12-22T18:36:49.353127Z","actor":"lab-admin","host":"lab-a","account":"soc-starter","group":"sudo","action":"grant","start":"2026-12-22T18:36:49.353127Z","end":"2026-12-22T18:41:49Z"}
+    ]
+  }
+]

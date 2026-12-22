@@ -1,17 +1,17 @@
 # Release ledger
 
-**Public development preview only. Native starter and full release are blocked.** Candidate identity is the full output of `git rev-parse HEAD` on the tested checkout. Record that ID with each new observation. Recheck affected gates after changes. No elapsed effort has been measured. Track focused work, setup delay and peer wait independently at each session.
+**Local native case verified. Full release blocked. GitHub remains at the earlier development preview.** Candidate identity is the full output of `git rev-parse HEAD` on the tested checkout. Record that ID with each new observation. Recheck affected gates after changes. No elapsed effort has been measured. Track focused work, setup delay and peer wait independently at each session.
 
 | Phase and expected proof | Status and reference | Next owner and checkpoint |
 |---|---|---|
-| 1 · native case and cleanup | Blocked, [starter](../cases/starter.md) has no H-01, state, access, approval or verdict | Operator at next guest session supplies LAB-01 using [runbook](live.md) |
+| 1 · native case and cleanup | Verified locally, [starter](../cases/starter.md) and CALL-01 | Analyst retains authorization uncertainty until historical clock evidence exists |
 | 1 · public starter | Pending evidence and reader test | Coordinator checks signed-out case after native proof |
-| 2 · trace and health | Blocked, [W01](../detections/README.md) | Operator after phase 1 verifies resources, event path and recovery |
+| 2 · trace and health | Verified [W02](../detections/README.md) event, finding, alert and [marker recovery](../evidence/wazuh/coverage.md) | Source owner confirms independent register health before sign-off |
 | 3 · development policy behavior | Verified on synthetic fixtures at c50aa06, [tests](../triage/test_policy.py) | Maintainer reruns smoke on every revision |
 | 3 · sealed benchmark | Pending, [design](../evaluation/README.md) | Custodian before tuning freezes families and hides at least eight scenarios |
 | 4 · reproducible comparison | Verified on development only, [ledger](../evaluation/ledger.csv) | Analyst verifies counts on sealed run after pinning |
 | 4 · known and unseen replay, challenge, blind takeover | Pending, [review forms](peer.md) | Independent peer before full release |
-| 5 · authority and verification | Blocked, [open record](../response/record.md) | Lead decides after live escalation, independent verifier checks after approved change, Mira reviews residual risk |
+| 5 · authority and verification | [Approved removal and operator checks](../response/live.md) complete, independent proof blocked | [Verifier](verification.md) before closure, Mira reviews residual risk and register evidence |
 | 5 · signed-out timed discovery | Pending | Coordinator times unbriefed human on candidate before release |
 
 ## AI reviews

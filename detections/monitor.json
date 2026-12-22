@@ -1,0 +1,73 @@
+{
+  "type": "monitor",
+  "name": "SOC lab privileged grant",
+  "monitor_type": "query_level_monitor",
+  "enabled": true,
+  "schedule": {
+    "period": {
+      "interval": 1,
+      "unit": "MINUTES"
+    }
+  },
+  "inputs": [
+    {
+      "search": {
+        "indices": [
+          "wazuh-findings-v5-system-activity"
+        ],
+        "query": {
+          "size": 1,
+          "query": {
+            "bool": {
+              "filter": [
+                {
+                  "term": {
+                    "event.action": "user-added-to-group"
+                  }
+                },
+                {
+                  "term": {
+                    "group.name": "sudo"
+                  }
+                },
+                {
+                  "term": {
+                    "user.target.name": "soc-starter"
+                  }
+                },
+                {
+                  "term": {
+                    "wazuh.rule.id": "58cbf651-55c9-5a41-8b2c-132be9cf4902"
+                  }
+                },
+                {
+                  "range": {
+                    "@timestamp": {
+                      "gte": "now-4m",
+                      "lte": "now"
+                    }
+                  }
+                }
+              ]
+            }
+          }
+        }
+      }
+    }
+  ],
+  "triggers": [
+    {
+      "query_level_trigger": {
+        "name": "Check effective access",
+        "severity": "2",
+        "condition": {
+          "script": {
+            "source": "ctx.results[0].hits.total.value > 0",
+            "lang": "painless"
+          }
+        },
+        "actions": []
+      }
+    }
+  ]
+}

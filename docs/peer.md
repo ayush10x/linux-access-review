@@ -34,3 +34,19 @@ Copy once per check. Every row is pending until the coordinator links the eviden
 | Rerun commit, result, evidence link and resolution | Pending coordinator before release |
 
 Use “not applicable” for unrelated fields. A self-run or AI review belongs in a separate record. Recheck affected gates when the candidate changes.
+
+## Sealed execution without publication
+
+Use the local candidate bundle for prepublication checks. Clone the Git bundle with `git clone candidate.bundle candidate` and enter candidate. The custodian must create genuinely independent families, precommit input and label hashes privately, record the family split and check that no held-out family was used in development. Keep the labels unavailable to the runner until receipt verification. Use the same schema as the example development data and labels. Preserve UTC, permissions, reviewer roles and the full candidate commit.
+
+```sh
+python3 evaluation/sealed.py replay ../sealed-input.json INPUT_SHA256 ../private-run
+```
+
+Record the printed receipt hash independently before the custodian releases labels. Verify the receipt is unchanged, then use
+
+```sh
+python3 evaluation/sealed.py score ../sealed-labels.json LABEL_SHA256 ../private-run
+```
+
+The runner compares the two histories, final cases and source issues. It refuses a code change between stages and refuses to overwrite the first result. It cannot prove that the custodian kept labels private. A rehearsal with visible development fixtures is a tooling test only. No hidden inputs should be sent to the implementation agent before the freeze.

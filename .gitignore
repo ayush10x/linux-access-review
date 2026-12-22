@@ -11,3 +11,5 @@
 !detections/*.xml
 !.gitignore
 !LICENSE
+!evidence/wazuh/w02.json
+!detections/monitor.json

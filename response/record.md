@@ -1,4 +1,4 @@
-# Response register · R01
+# Response planning template · see [live register](live.md)
 
 **Open template. No execution authority.** D05 is the synthetic rehearsal. Apply this register to a separately identified live exercise only after the human analyst has recorded a disposition and actual lab permission is documented. Times below use UTC. Relative deadlines are proposed exercise targets. Replace them with agreed timestamps before action.
 
@@ -8,7 +8,7 @@
 |---|---|
 | Lab permission | Pending lab owner before R01. Identify isolated guest, authorized administrator, disposable account, group, allowed grant, test, cleanup and emergency recovery limits. |
 | Escalation | Pending analyst at corroboration. Record case, evidence, lead notice within 15 minutes, actual receipt and acknowledgment. Chase missing acknowledgment with the duty lead at the agreed check-in. |
-| Decision | Pending incident lead before any response. Compare [three options](manager-memo.md), record selected action, reason, approver role and ID, approval UTC, operator and verifier IDs, permitted host/account/group/action, start, end and response due UTC. Confirm fallback access. |
+| Decision | Pending incident lead before any response. Compare [three options](development-memo.md), record selected action, reason, approver role and ID, approval UTC, operator and verifier IDs, permitted host/account/group/action, start, end and response due UTC. Confirm fallback access. |
 | Rollback | Pending explicit lead authorization before execution. If status fails after the change, pause, preserve the failure and contact the service owner. Record recovery action, scope and authorized window. Restoring access requires explicit approval. Verify recovery and obtain a revised containment decision. |
 | Execution | Pending operator within signed window. Record before-state, precise allowed change, UTC and outcome. Stop for changed scope or expired approval. No other grants, accounts or service identities are in scope. |
 

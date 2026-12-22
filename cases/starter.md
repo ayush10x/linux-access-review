@@ -1,28 +1,34 @@
-# NATIVE-01 · Ubuntu change investigation
+# NATIVE-01 · Did the grant take effect?
 
 ## Verdict and next action
 
-**Live template · revision 0 · as-of UTC pending LAB-01.** No analyst verdict yet. The lab operator owns [inventory LAB-01](../docs/live.md) at the next VM session. Native trigger, actor, guest, target, group, action and result are unknown until SCOPE-01–H-01. Wazuh alert pending W01. Severity and confidence cannot be rated without the event and access probe.
+**CALL-01 · owner’s first analyst disposition · revision 2.** Recorded after review of the summarized evidence in this session. The earlier operator assessment follows. The verdict is human-authored, with the exercise operated by an AI agent.
 
-| Effective access | Authorization | Coverage | Urgency |
-|---|---|---|---|
-| Unknown until fresh checks | CHG-001 pending scope review | Native source unverified | No live incident established |
+> I conclude that the test account gained effective root access and lost the tested access after removal: S-01 showed denial, H-01 logged the grant, S-02 returned UID 0, and S-03 showed denial again. The service returned OK at every check, and the simulated ticket matched the change’s scope, but I’d leave authorization unconfirmed because the host clock wasn’t synchronized. A trusted timestamp or a measured clock offset would let me decide whether the grant fell inside the approved window.
+
+**Agent-operated live Ubuntu case · revision 1 · evidence cutoff 2026-12-22 18:29:07.219245 guest UTC.** The test account gained effective privilege for the tested command. Cleanup removed it. The grant matched the simulated ticket on the guest clock. Absolute clock uncertainty leaves approval timing unresolved under the strict replay policy. The analyst subsequently recorded CALL-01 above.
+
+A native usermod record reports lab-admin's addition of soc-starter to sudo on lab-a when correlated with the sudo command record. High potential impact, high confidence in this narrow access change. No continuing emergency observed. Native collection was available for this interval. Wazuh was not installed during this capture.
 
 ## UTC timeline and evidence
 
-Reserved IDs below are collection tasks. Add captured items to the [manifest](../evidence/manifest.csv) with actual times and links.
+[Sanitized excerpts and method](../evidence/native/observations.md) · [Manifest](../evidence/manifest.csv)
 
-| UTC pending | Evidence and interpretation |
-|---|---|
-| LAB-01–S-01 | Clock uncertainty, scope, ticket visibility and cutoff, state, fresh probe and mock readiness before the change |
-| S-02–H-01 | Attempt and result, event time, ingestion, selector, target field and observation UTC. Compare membership separately with the newly tested operation. |
-| S-03–CALL-01 | Cleanup check, pickup, corroboration, first human decision and handoff. Record notice, acknowledgment, recheck and verification if triggered. |
-| W01 | Pending live alert UTC, decoder and rule, traced target and comparison with H-01 |
+| Guest UTC | Evidence | Interpretation |
+|---|---|---|
+| 18:29:03.204690 | CHG-001 | Simulated grant visible before action, exact actor, host, account, group and action |
+| 18:29:04.248455 | S-01 | No membership, explicit policy denial |
+| 18:29:04.267557–04.282556 | H-01 | sudo command, usermod target soc-starter and successful exit |
+| 18:29:04.600077 | S-02 | Membership present and fresh sudo identity probe returned UID 0 |
+| 18:29:04.602800–05.186206 | S-03 | Scoped removal, absent membership and fresh policy denial |
+| 18:29:07.192692 | Journal retrieval | Native evidence correlated by actor, target, action and time |
+
+Separate ingestion time unknown. Live alert, queue pickup, lead notice, acknowledgment and response handoff are inapplicable to this scripted native exercise. No contemporaneous human decision was captured.
 
 ## Reasoning, coverage and impact
 
-Routine maintenance predicts a visible ticket matching actor, host, target, group, action and the entire uncertain event interval. Compare those fields before closing. A failed attempt or stale session can explain conflicting observations. Repeat the fresh probe and preserve both results. Review from baseline through cleanup. Older sessions, alternate rights and historical use outside the window remain unresolved. A changed entitlement could affect the mock desk signal. No service observation yet. Record source last-seen, interval and grace at W01.
+Scheduled maintenance predicts a scoped ticket and prompt reversal. Both appear in this exercise. A mere attempt cannot explain the fresh UID change. Unrelated direct permissions would warrant checking policy history if access persisted. All three reads by soc-status returned OK with exit zero. The mock support desk could have lost a readiness signal between checks. This review spans baseline through journal retrieval and cannot rule out other sessions or historical use. NTP was unsynchronized. Microsecond display precision does not establish clock accuracy.
 
 ## Handoff and closure
 
-The analyst owns CALL-01 before local sign-off. Preserve the human decision and evidence links here as revision 1. Require native event, separate state and effective-access checks, authorization assessment and cleanup proof. Escalate unexpected access to the lead using the [handoff](escalation.md). Reopen on contradictory evidence, persistent privilege or service failure.
+CALL-01 retains the evidence distinction. At the next review, the analyst should obtain contemporaneous clock evidence or leave timing unconfirmed. Check independently timed approval evidence before asserting strict authorization. Reopen on contradictory observations, continuing access or service failure. The same agent ran all checks. Independent response proof belongs to [R01](../response/record.md).

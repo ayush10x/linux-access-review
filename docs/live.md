@@ -1,6 +1,6 @@
 # Private Ubuntu exercise · operator runbook
 
-Only the human operator works on the VM. Keep the guest private and use dummy data throughout. Stop if the identity, policy, lab permission, window or cleanup scope is unclear. No replay output authorizes a change. Record focused work, setup delays and time waiting on a peer separately.
+Assign one authorized lab operator. In this run the owner explicitly delegated operation to the agent on a new isolated guest. Keep the guest private and use dummy data throughout. Stop if the identity, policy, lab permission, window or cleanup scope is unclear. No replay output authorizes a change. Record focused work, setup delays and time waiting on a peer separately.
 
 ## First checkpoint · inventory only
 
