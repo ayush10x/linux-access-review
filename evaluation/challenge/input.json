@@ -1,0 +1,426 @@
+[
+  {
+    "host": "loom1",
+    "actor": "ops",
+    "account": "weaver",
+    "group": "render",
+    "action": "grant",
+    "id": "H01",
+    "source": "audit",
+    "event": "H01e",
+    "evidence": "H01p",
+    "before": false,
+    "after": true,
+    "member": true,
+    "result": "success",
+    "time": "2026-06-30T12:10:00Z",
+    "skew": 120,
+    "arrival": "2026-06-30T12:11:00Z",
+    "cutoffs": [
+      "2026-06-30T12:12:00Z"
+    ],
+    "health": [
+      {
+        "id": "H01s",
+        "at": "2026-06-30T12:09:30Z",
+        "channel": "healthy",
+        "feed": "healthy"
+      }
+    ],
+    "approvals": [
+      {
+        "host": "loom1",
+        "actor": "ops",
+        "account": "weaver",
+        "group": "render",
+        "action": "grant",
+        "id": "H01a",
+        "at": "2026-06-30T12:00:00Z",
+        "start": "2026-06-30T17:38:00+05:30",
+        "end": "2026-06-30T17:42:00+05:30",
+        "approved": true,
+        "status": "approved"
+      }
+    ],
+    "critical": true
+  },
+  {
+    "host": "loom2",
+    "actor": "ops",
+    "account": "weaver",
+    "group": "render",
+    "action": "grant",
+    "id": "H02",
+    "source": "audit",
+    "event": "H02e",
+    "evidence": "H02p",
+    "before": false,
+    "after": true,
+    "member": true,
+    "result": "success",
+    "time": "2026-06-30T12:10:00Z",
+    "skew": 120,
+    "arrival": "2026-06-30T12:11:00Z",
+    "cutoffs": [
+      "2026-06-30T12:12:00Z"
+    ],
+    "health": [
+      {
+        "id": "H02s",
+        "at": "2026-06-30T12:09:30Z",
+        "channel": "healthy",
+        "feed": "healthy"
+      }
+    ],
+    "approvals": [
+      {
+        "host": "loom2",
+        "actor": "ops",
+        "account": "weaver",
+        "group": "render",
+        "action": "grant",
+        "id": "H02a",
+        "at": "2026-06-30T12:00:00Z",
+        "start": "2026-06-30T17:41:00+05:30",
+        "end": "2026-06-30T17:42:00+05:30",
+        "approved": true,
+        "status": "approved"
+      }
+    ],
+    "critical": true
+  },
+  {
+    "host": "loom3",
+    "actor": "ops",
+    "account": "weaver",
+    "group": "render",
+    "action": "grant",
+    "id": "H03",
+    "source": "audit",
+    "event": "H03e",
+    "evidence": "H03p",
+    "before": false,
+    "after": true,
+    "member": true,
+    "result": "success",
+    "time": "2026-06-30T12:10:00Z",
+    "skew": 0,
+    "arrival": "2026-06-30T12:11:00Z",
+    "cutoffs": [
+      "2026-06-30T12:12:00Z"
+    ],
+    "health": [
+      {
+        "id": "H03s",
+        "at": "2026-06-30T12:09:30Z",
+        "channel": "healthy",
+        "feed": "healthy"
+      }
+    ],
+    "approvals": [
+      {
+        "host": "loom3",
+        "actor": "ops",
+        "account": "dyer",
+        "group": "render",
+        "action": "grant",
+        "id": "H03b",
+        "at": "2026-06-30T12:00:00Z",
+        "start": "2026-06-30T12:01:00Z",
+        "end": "2026-06-30T12:20:00Z",
+        "approved": true,
+        "status": "approved"
+      },
+      {
+        "host": "loom3",
+        "actor": "ops",
+        "account": "weaver",
+        "group": "print",
+        "action": "grant",
+        "id": "H03a",
+        "at": "2026-06-30T12:00:00Z",
+        "start": "2026-06-30T12:01:00Z",
+        "end": "2026-06-30T12:20:00Z",
+        "approved": true,
+        "status": "approved"
+      }
+    ],
+    "critical": true
+  },
+  {
+    "host": "loom4",
+    "actor": "ops",
+    "account": "weaver",
+    "group": "render",
+    "action": "grant",
+    "id": "H04",
+    "source": "audit",
+    "event": "H04e",
+    "evidence": "H04p",
+    "before": false,
+    "after": true,
+    "member": true,
+    "result": "success",
+    "time": "2026-06-30T12:10:00Z",
+    "skew": 0,
+    "arrival": "2026-06-30T12:11:00Z",
+    "cutoffs": [
+      "2026-06-30T12:12:00Z"
+    ],
+    "health": [
+      {
+        "id": "H04s",
+        "at": "2026-06-30T12:09:30Z",
+        "channel": "healthy",
+        "feed": "healthy"
+      }
+    ],
+    "approvals": [
+      {
+        "host": "loom4",
+        "actor": "ops",
+        "account": "dyer",
+        "group": "render",
+        "action": "grant",
+        "id": "H04b",
+        "at": "2026-06-30T12:00:00Z",
+        "start": "2026-06-30T12:01:00Z",
+        "end": "2026-06-30T12:20:00Z",
+        "approved": true,
+        "status": "approved"
+      },
+      {
+        "host": "loom4",
+        "actor": "ops",
+        "account": "weaver",
+        "group": "render",
+        "action": "grant",
+        "id": "H04a",
+        "at": "2026-06-30T12:00:00Z",
+        "start": "2026-06-30T12:01:00Z",
+        "end": "2026-06-30T12:20:00Z",
+        "approved": true,
+        "status": "approved"
+      }
+    ],
+    "critical": true
+  },
+  {
+    "host": "loom5",
+    "actor": "ops",
+    "account": "weaver",
+    "group": "render",
+    "action": "grant",
+    "id": "H05",
+    "source": "audit",
+    "event": "H05e",
+    "evidence": "H05p",
+    "before": false,
+    "after": true,
+    "member": true,
+    "result": "success",
+    "time": "2026-06-30T12:10:00Z",
+    "skew": 0,
+    "arrival": "2026-06-30T12:11:00Z",
+    "cutoffs": [
+      "2026-06-30T12:12:00Z"
+    ],
+    "health": [
+      {
+        "id": "H05s",
+        "at": "2026-06-30T12:05:00Z",
+        "channel": "healthy",
+        "feed": "healthy"
+      },
+      {
+        "id": "H05t",
+        "at": "2026-06-30T12:05:00Z",
+        "channel": "healthy",
+        "feed": "healthy"
+      }
+    ],
+    "approvals": [
+      {
+        "host": "loom5",
+        "actor": "ops",
+        "account": "weaver",
+        "group": "render",
+        "action": "grant",
+        "id": "H05a",
+        "at": "2026-06-30T12:00:00Z",
+        "start": "2026-06-30T12:01:00Z",
+        "end": "2026-06-30T12:20:00Z",
+        "approved": true,
+        "status": "approved"
+      }
+    ],
+    "critical": true
+  },
+  {
+    "host": "loom6",
+    "actor": "ops",
+    "account": "weaver",
+    "group": "render",
+    "action": "grant",
+    "id": "H06",
+    "source": "audit",
+    "event": "H06e",
+    "evidence": "H06p",
+    "before": false,
+    "after": true,
+    "member": true,
+    "result": "success",
+    "time": "2026-06-30T12:10:00Z",
+    "skew": 0,
+    "arrival": "2026-06-30T12:11:00Z",
+    "cutoffs": [
+      "2026-06-30T12:12:00Z"
+    ],
+    "health": [
+      {
+        "id": "H06s",
+        "at": "2026-06-30T12:04:59Z",
+        "channel": "healthy",
+        "feed": "healthy"
+      },
+      {
+        "id": "H06t",
+        "at": "2026-06-30T12:04:59Z",
+        "channel": "healthy",
+        "feed": "healthy"
+      }
+    ],
+    "approvals": [
+      {
+        "host": "loom6",
+        "actor": "ops",
+        "account": "weaver",
+        "group": "render",
+        "action": "grant",
+        "id": "H06a",
+        "at": "2026-06-30T12:00:00Z",
+        "start": "2026-06-30T12:01:00Z",
+        "end": "2026-06-30T12:20:00Z",
+        "approved": true,
+        "status": "approved"
+      }
+    ],
+    "critical": true
+  },
+  {
+    "host": "loom7",
+    "actor": "ops",
+    "account": "weaver",
+    "group": "render",
+    "action": "grant",
+    "id": "H07",
+    "source": "audit",
+    "event": "H07e",
+    "evidence": "H07p",
+    "before": false,
+    "after": true,
+    "member": true,
+    "result": "success",
+    "time": "2026-06-30T12:10:00Z",
+    "skew": 0,
+    "arrival": "2026-06-30T12:11:00Z",
+    "cutoffs": [
+      "2026-06-30T12:12:00Z"
+    ],
+    "health": [
+      {
+        "id": "H07s",
+        "at": "2026-06-30T12:09:30Z",
+        "channel": "healthy",
+        "feed": "healthy"
+      }
+    ],
+    "approvals": [
+      {
+        "host": "loom7",
+        "actor": "ops",
+        "account": "weaver",
+        "group": "render",
+        "action": "grant",
+        "id": "H07a",
+        "at": "2026-06-30T12:00:00Z",
+        "start": "2026-06-30T12:01:00Z",
+        "end": "2026-06-30T12:20:00Z",
+        "approved": true,
+        "status": "approved"
+      },
+      {
+        "host": "loom7",
+        "actor": "ops",
+        "account": "weaver",
+        "group": "render",
+        "action": "grant",
+        "id": "H07b",
+        "at": "2026-06-30T12:12:00Z",
+        "start": "2026-06-30T12:06:00Z",
+        "end": "2026-06-30T12:20:00Z",
+        "approved": true,
+        "status": "approved"
+      }
+    ],
+    "critical": true
+  },
+  {
+    "host": "loom8",
+    "actor": "ops",
+    "account": "weaver",
+    "group": "render",
+    "action": "grant",
+    "id": "H08",
+    "source": "audit",
+    "event": "H08e",
+    "evidence": "H08p",
+    "before": false,
+    "after": true,
+    "member": true,
+    "result": "success",
+    "time": "2026-06-30T12:10:00Z",
+    "skew": 0,
+    "arrival": "2026-06-30T12:11:00Z",
+    "cutoffs": [
+      "2026-06-30T12:12:00Z"
+    ],
+    "health": [
+      {
+        "id": "H08s",
+        "at": "2026-06-30T12:09:30Z",
+        "channel": "healthy",
+        "feed": "healthy"
+      }
+    ],
+    "approvals": [
+      {
+        "host": "loom8",
+        "actor": "ops",
+        "account": "weaver",
+        "group": "render",
+        "action": "grant",
+        "id": "H08a",
+        "at": "2026-06-30T12:00:00Z",
+        "start": "2026-06-30T12:01:00Z",
+        "end": "2026-06-30T12:20:00Z",
+        "approved": true,
+        "status": "approved"
+      },
+      {
+        "host": "loom8",
+        "actor": "ops",
+        "account": "weaver",
+        "group": "render",
+        "action": "grant",
+        "id": "H08b",
+        "at": "2026-06-30T12:12:01Z",
+        "start": "2026-06-30T12:06:00Z",
+        "end": "2026-06-30T12:20:00Z",
+        "approved": true,
+        "status": "approved"
+      }
+    ],
+    "critical": true
+  }
+]

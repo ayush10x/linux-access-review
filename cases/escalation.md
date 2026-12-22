@@ -2,7 +2,7 @@
 
 ## Verdict and next action
 
-**Synthetic replay · revision 1 · 2026-01-10 10:03 UTC.** Page the simulated incident lead provisionally by **10:18** and confirm receipt. The duty analyst should request a decision on one reversible removal by 10:33. No execution authority exists.
+**Synthetic replay · revision 1 · 2026-01-10 10:03 UTC.** Page the simulated incident lead provisionally at **10:03**. Record the send and receipt separately. If unacknowledged by 10:08, use the simulated duty phone to reach Jo, backup incident lead. Escalate unresolved silence to the duty manager by 10:18. The duty analyst should request a decision on one reversible removal by 10:33. No execution authority exists.
 
 E05 reports a successful `sudo` grant by `lab-admin` to `soc-starter` on mock desk host `lab-a`. High urgency follows from the critical entitlement. The replay supports effective access with high confidence given its inputs. Authorization is pending. The event channel is healthy and the approval register degraded. No human verdict or Wazuh alert is claimed.
 
@@ -23,4 +23,4 @@ An approved change during the outage would predict a ticket matching all five fi
 
 ## Handoff and closure
 
-The incoming analyst should check the lead acknowledgment first and escalate silence at 10:18. Confirm Sol owns register recovery separately. Use the [manager decision](../response/development-memo.md) and [operator and verifier record](../response/record.md#verification). Before and after results are pending. Require a fresh denial and an independent `soc-status` read returning `OK`. Service failure triggers [rollback review](../response/record.md#authority-and-scope). Missing proof or unexplained activity keeps the case open. Mira owns [remaining risk](../response/record.md#residual-risk) at 10:33.
+The incoming analyst should check the send and acknowledgment log first. If no page is recorded, send it immediately and apply any overdue escalation steps now. Confirm Sol owns register recovery separately. Use the [manager decision](../response/development-memo.md) and [operator and verifier record](../response/record.md#verification). Before and after results are pending. Require a fresh denial and an independent `soc-status` read returning `OK`. Service failure triggers [rollback review](../response/record.md#authority-and-scope). Missing proof or unexplained activity keeps the case open. Mira owns [remaining risk](../response/record.md#residual-risk) at 10:33.

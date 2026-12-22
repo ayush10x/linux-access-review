@@ -1,0 +1,74 @@
+{
+  "H01": {
+    "kind": "offset",
+    "effective": "yes",
+    "authorization": "approved",
+    "baseline": "review",
+    "revised": "close",
+    "actionable": false,
+    "adjudicable": true
+  },
+  "H02": {
+    "kind": "offset",
+    "effective": "yes",
+    "authorization": "unmatched",
+    "baseline": "review",
+    "revised": "escalate",
+    "actionable": true,
+    "adjudicable": true
+  },
+  "H03": {
+    "kind": "composition",
+    "effective": "yes",
+    "authorization": "unmatched",
+    "baseline": "review",
+    "revised": "escalate",
+    "actionable": true,
+    "adjudicable": true
+  },
+  "H04": {
+    "kind": "composition",
+    "effective": "yes",
+    "authorization": "approved",
+    "baseline": "review",
+    "revised": "close",
+    "actionable": false,
+    "adjudicable": true
+  },
+  "H05": {
+    "kind": "freshness",
+    "effective": "yes",
+    "authorization": "approved",
+    "baseline": "review",
+    "revised": "close",
+    "actionable": false,
+    "adjudicable": true
+  },
+  "H06": {
+    "kind": "freshness",
+    "effective": "yes",
+    "authorization": "pending",
+    "baseline": "review",
+    "revised": "provisional",
+    "actionable": true,
+    "adjudicable": true
+  },
+  "H07": {
+    "kind": "visibility",
+    "effective": "yes",
+    "authorization": "pending",
+    "baseline": "review",
+    "revised": "provisional",
+    "actionable": true,
+    "adjudicable": true
+  },
+  "H08": {
+    "kind": "visibility",
+    "effective": "yes",
+    "authorization": "approved",
+    "baseline": "review",
+    "revised": "close",
+    "actionable": false,
+    "adjudicable": true
+  }
+}

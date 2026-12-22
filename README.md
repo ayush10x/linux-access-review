@@ -1,12 +1,14 @@
 # Linux privileged access investigation
 
-**SOC Analyst L1 portfolio · live Ubuntu lab and reproducible offline replay**
+**SOC Analyst L1 portfolio · AI-reviewed release · independent human checks pending**
 
 Did a Linux account gain usable privilege, did the approval cover it, and did removal preserve the mock trading-support status check?
 
 **[Read the native case](cases/starter.md)** · [Wazuh finding and alert](evidence/wazuh/trace.md) · [Response decision](response/manager-memo.md) · [Development results](evaluation/README.md)
 
-The test account went from explicit denial to UID 0 and back to denial. The status read returned OK at all three checks. Wazuh 5.0 detected a second grant. Clock uncertainty limits the authorization conclusion. The same operator performed the before and after checks. Independent verification and sealed evaluation remain [open](docs/gates.md).
+The test account went from explicit denial to UID 0 and back to denial. The status read returned OK at all three checks. Wazuh 5.0 detected a second grant. Clock uncertainty limits the authorization conclusion. The same operator performed the before and after checks. Independent human verification and a human-held benchmark remain [open](docs/gates.md).
+
+In a separate [eight-case AI challenge](evaluation/challenge/README.md), the revised policy flagged all four actionable cases and matched seven of eight exact routes. One clock-boundary case explains the difference. The 18 development cases are scored separately.
 
 The project owner defined the brief, wrote the [first analyst verdict](cases/starter.md) and approved the scoped response as simulated lead. AI agents implemented and operated the isolated lab, wrote the analysis and created the replay, fixtures and tests. The [response register](response/live.md) distinguishes the scripted notice from human acknowledgment.
 

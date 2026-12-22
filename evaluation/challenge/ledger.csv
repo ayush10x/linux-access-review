@@ -1,0 +1,17 @@
+case,scenario,policy,expected_effective,effective,expected_auth,auth,expected_route,route,adjudicable,expected_action,action,event,observation,revision
+H01,offset,baseline,yes,yes,na,na,review,review,True,False,True,H01e,H01p,1
+H02,offset,baseline,yes,yes,na,na,review,review,True,True,True,H02e,H02p,1
+H03,composition,baseline,yes,yes,na,na,review,review,True,True,True,H03e,H03p,1
+H04,composition,baseline,yes,yes,na,na,review,review,True,False,True,H04e,H04p,1
+H05,freshness,baseline,yes,yes,na,na,review,review,True,False,True,H05e,H05p,1
+H06,freshness,baseline,yes,yes,na,na,review,review,True,True,True,H06e,H06p,1
+H07,visibility,baseline,yes,yes,na,na,review,review,True,True,True,H07e,H07p,1
+H08,visibility,baseline,yes,yes,na,na,review,review,True,False,True,H08e,H08p,1
+H01,offset,revised,yes,yes,approved,approved,close,close,True,False,False,H01e,H01p,1
+H02,offset,revised,yes,yes,unmatched,pending,escalate,provisional,True,True,True,H02e,H02p,1
+H03,composition,revised,yes,yes,unmatched,unmatched,escalate,escalate,True,True,True,H03e,H03p,1
+H04,composition,revised,yes,yes,approved,approved,close,close,True,False,False,H04e,H04p,1
+H05,freshness,revised,yes,yes,approved,approved,close,close,True,False,False,H05e,H05p,1
+H06,freshness,revised,yes,yes,pending,pending,provisional,provisional,True,True,True,H06e,H06p,1
+H07,visibility,revised,yes,yes,pending,pending,provisional,provisional,True,True,True,H07e,H07p,1
+H08,visibility,revised,yes,yes,approved,approved,close,close,True,False,False,H08e,H08p,1

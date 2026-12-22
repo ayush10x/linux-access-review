@@ -1,6 +1,6 @@
 # Decide whether to remove one grant now
 
-**Urgent · D05 synthetic rehearsal · 2026-01-10 10:03 UTC.** Request a decision from the simulated incident lead on removing only the new `sudo` membership for `soc-starter` on `lab-a`. The analyst should notify the lead by 10:18 and request a decision by 10:33. No human notice, approval or execution is recorded.
+**Urgent · D05 synthetic rehearsal · 2026-01-10 10:03 UTC.** Request a decision from the simulated incident lead on removing only the new `sudo` membership for `soc-starter` on `lab-a`. The analyst should notify the lead at 10:03, call backup lead Jo at 10:08 if unanswered, escalate silence by 10:18 and request a decision by 10:33. No human notice, approval or execution is recorded.
 
 [The packet](../cases/escalation.md) links E05 to O05, which indicates new effective privilege. F05 leaves authorization unresolved. There is no evidence here of use or disruption. The mock opening desk could lose its readiness signal if access or service dependencies change.
 
