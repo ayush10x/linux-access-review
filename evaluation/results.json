@@ -1,0 +1,61 @@
+{
+  "decision_sha256": "750f7992cb0f14e72c56639d41ebd43fa675d987c3c464df9884341cf95f81d4",
+  "scenarios": 18,
+  "revisions": 39,
+  "baseline": {
+    "TP": 10,
+    "FP": 2,
+    "FN": 0,
+    "TN": 1,
+    "actionable": 10,
+    "missed": 0,
+    "uncertain_actionable": 0,
+    "late": 0,
+    "timing_unknown": 10,
+    "indeterminate": 3,
+    "provisional": 0,
+    "expected_provisional": 0,
+    "gaps": 2,
+    "route_hits": 18,
+    "effective_hits": 18,
+    "authorization_hits": null,
+    "precision": {
+      "numerator": 10,
+      "denominator": 12,
+      "value": 0.8333333333333334
+    },
+    "recall": {
+      "numerator": 10,
+      "denominator": 10,
+      "value": 1.0
+    }
+  },
+  "revised": {
+    "TP": 10,
+    "FP": 0,
+    "FN": 0,
+    "TN": 3,
+    "actionable": 10,
+    "missed": 0,
+    "uncertain_actionable": 3,
+    "late": 0,
+    "timing_unknown": 10,
+    "indeterminate": 6,
+    "provisional": 3,
+    "expected_provisional": 3,
+    "gaps": 2,
+    "route_hits": 18,
+    "effective_hits": 18,
+    "authorization_hits": 18,
+    "precision": {
+      "numerator": 10,
+      "denominator": 10,
+      "value": 1.0
+    },
+    "recall": {
+      "numerator": 10,
+      "denominator": 10,
+      "value": 1.0
+    }
+  }
+}
