@@ -12,7 +12,7 @@ Two offline runs reproduce **18 synthetic cases**. In D05, access changes while 
 
 ## Reproduce offline
 
-From a checkout with Python 3.11+ (reference interpreter CPython 3.15.0rc1, standard library only), run
+From a checkout with Python 3.11+ (reference interpreter CPython 3.13.1, standard library only), run
 
 ```sh
 python3 smoke.py

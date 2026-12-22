@@ -20,5 +20,5 @@ Reproduce with `python3 -m triage fixtures/dev.json ../trial` from the checkout 
 ## Contribution and decision record
 
 - The owner supplied the investigation question, permissions model, policy comparison and reporting requirements. Hands-on actions and first disposition await attributable records.
-- AI-assisted [development fixture lock](https://github.com/ayush10x/linux-access-review/commit/eef721a) models approved, unexpected, failed and silent examples plus edge cases. No customer data. Simulated approvals are preapproved fixture rows.
-- AI-assisted [paired replay and scorer](https://github.com/ayush10x/linux-access-review/commit/c50aa06) preserve D14 history because a final close can conceal review effort. Compare [results](../evaluation/README.md). No external reviewer supplied inputs. Human checks are tracked in the [gate ledger](gates.md).
+- AI-assisted [development fixture lock](https://github.com/ayush10x/linux-access-review/commit/eef721acdcd7acabbb4edfd3c7376cee35e8b9d3) models approved, unexpected, failed and silent examples plus edge cases. No customer data. Simulated approvals are preapproved fixture rows.
+- AI-assisted [paired replay and scorer](https://github.com/ayush10x/linux-access-review/commit/c50aa062d3d39c65f1a4439523e33d4cfac03964) preserve D14 history because a final close can conceal review effort. Compare [results](../evaluation/README.md). No external reviewer supplied inputs. Human checks are tracked in the [gate ledger](gates.md).

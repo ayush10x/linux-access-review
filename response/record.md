@@ -31,3 +31,7 @@ The analyst reviews from 15 minutes before the grant through final verification.
 * Review native authorization and available activity records for prior use. An empty or incomplete log does not exclude activity.
 
 All three reviews are pending the analyst before closure. Risk owner Mira must record a dated decision for remaining uncertainty with scope, rationale, accountable owner, expiry, compensating checks and next review. Escalate expired exceptions. Missing or failed verification, persistent access, unexplained activity or rollback keeps the case open or reopens it. Require approved remediation, both successful independent tests, explained activity, [source recovery](coverage.md) and recorded risk disposition before closure. Preserve each revision and original human call.
+
+## Negative test
+
+[Response tests](../triage/test_response.py) exercise a synthetic service failure after successful privilege removal, same-person verification, late acknowledgment and delayed recheck. The [helper](../triage/response.py) accepts already reviewed facts as of cutoff. It assumes a 15-minute acknowledgment limit after notice in that exercise. The D05 packet sets an earlier explicit check-in. Eligibility only permits human review. The helper cannot authenticate roles or close a case.
