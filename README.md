@@ -6,7 +6,7 @@ Did a Linux account gain usable privilege, did the approval cover it, and did re
 
 **[Read the Linux lab case](cases/starter.md)** · [Wazuh alert exercise](evidence/wazuh/trace.md) · [R01 response exercise](response/manager-memo.md) · [Synthetic shift handoff](cases/escalation.md)
 
-In the Linux lab case (NATIVE-01), the account went from denial to root access for the tested command, then back to denial after the grant was removed. The trading-support status check returned OK throughout. Clock uncertainty limits the authorization conclusion, and the same operator performed the before and after checks. The separate Wazuh exercise (W02) shows alerting for another grant. A third exercise (R01) rehearses a response to a grant with no approval ticket. Independent human verification and a human-held benchmark remain [open](docs/gates.md).
+In the Linux lab case (NATIVE-01), the account went from denial to root access for the tested command, then back to denial after the grant was removed. The trading-support status check returned OK at all three checks. Clock uncertainty limits the authorization conclusion, and the same operator performed the before and after checks. The separate Wazuh exercise (W02) shows alerting for another grant. A third exercise (R01) rehearses a response to a grant with no approval ticket. Independent human verification and a human-held benchmark remain [open](docs/gates.md).
 
 In a separate [eight-case synthetic challenge](evaluation/challenge/README.md), the revised policy flagged all four actionable cases and matched seven of eight exact routes. The sole route disagreement involved an approval window that partly overlapped the possible event times. The 18 development cases are scored separately.
 

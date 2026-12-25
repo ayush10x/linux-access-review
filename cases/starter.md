@@ -31,4 +31,4 @@ Scheduled maintenance predicts a scoped ticket and prompt reversal. Both appear 
 
 ## Handoff and closure
 
-CALL-01 retains the evidence distinction. At the next review, the analyst should obtain contemporaneous clock evidence or leave timing unconfirmed. Check independently timed approval evidence before asserting strict authorization. Reopen on contradictory observations, continuing access or service failure. The same agent ran all checks. Independent response proof belongs to [R01](../response/record.md).
+CALL-01 retains the evidence distinction. At the next review, the analyst should obtain contemporaneous clock evidence or leave timing unconfirmed. Check independently timed approval evidence before asserting strict authorization. Reopen on contradictory observations, continuing access or service failure. The same automated operator ran all checks. Independent verification is still pending for the [separate R01 response exercise](../response/live.md).

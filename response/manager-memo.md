@@ -1,6 +1,6 @@
 # R01 · keep the case open for independent verification
 
-**Decision requested now.** Assign a separate verifier before closing. The simulated lead authorized one membership removal. The operator completed it on the disposable guest on 2026-12-22. No production assets were involved.
+**Decision requested now.** Assign a separate verifier before closing this lab response exercise. The simulated lead authorized one membership removal. The operator completed it on the disposable guest on 2026-12-22. No production assets were involved.
 
 The [operator evidence](live.md) shows a test account could execute a privileged identity check. The in-scenario grant had no ticket. The exercise itself had real permission. The account could have interfered with the mock desk readiness signal. All sampled service reads returned OK.
 
