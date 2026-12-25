@@ -4,11 +4,11 @@
 
 Did a Linux account gain usable privilege, did the approval cover it, and did removal preserve the mock trading-support status check?
 
-**[Read the native case](cases/starter.md)** · [Wazuh finding and alert](evidence/wazuh/trace.md) · [Response decision](response/manager-memo.md) · [Development results](evaluation/README.md)
+**[Read the Linux lab case](cases/starter.md)** · [Wazuh alert exercise](evidence/wazuh/trace.md) · [R01 response exercise](response/manager-memo.md) · [Synthetic shift handoff](cases/escalation.md)
 
-The test account went from explicit denial to UID 0 and back to denial. The status read returned OK at all three checks. Wazuh 5.0 detected a second grant. Clock uncertainty limits the authorization conclusion. The same operator performed the before and after checks. Independent human verification and a human-held benchmark remain [open](docs/gates.md).
+In the Linux lab case (NATIVE-01), the account went from denial to root access for the tested command, then back to denial after the grant was removed. The trading-support status check returned OK throughout. Clock uncertainty limits the authorization conclusion, and the same operator performed the before and after checks. The separate Wazuh exercise (W02) shows alerting for another grant. A third exercise (R01) rehearses a response to a grant with no approval ticket. Independent human verification and a human-held benchmark remain [open](docs/gates.md).
 
-In a separate [eight-case synthetic challenge](evaluation/challenge/README.md), the revised policy flagged all four actionable cases and matched seven of eight exact routes. One clock-boundary case explains the difference. The 18 development cases are scored separately.
+In a separate [eight-case synthetic challenge](evaluation/challenge/README.md), the revised policy flagged all four actionable cases and matched seven of eight exact routes. The sole route disagreement involved an approval window that partly overlapped the possible event times. The 18 development cases are scored separately.
 
 The project owner defined the brief, wrote the [first analyst verdict](cases/starter.md) and approved the scoped response as simulated lead. The lab setup, execution, draft analysis, replay and tests were automated. The [response register](response/live.md) distinguishes the scripted notice from human acknowledgment.
 
@@ -29,7 +29,8 @@ The live extract yields review and provisional routes. For the separate syntheti
 ## Review paths
 
 - [Architecture and trust boundaries](docs/architecture.md) · [Input contract](triage/README.md) · [Evidence manifest](evidence/manifest.csv)
-- [Results and queue](evaluation/README.md) · [Demo script and interview](docs/interview.md) · [Human review checklist](docs/checklist.md)
+- [Results and queue](evaluation/README.md) · [Synthetic shift handoff](cases/escalation.md) · [Human review checklist](docs/checklist.md)
+- Optional presentation material: [Demo and interview practice](docs/interview.md)
 - [Private lab runbook](docs/live.md) · [Collection plan](detections/README.md) · [Live response and authority](response/live.md)
 
-Keep private evidence outside this checkout. Only reviewed field extracts and synthetic examples belong here. See the [synthetic handoff](cases/escalation.md) for the incomplete-approval scenario.
+Keep private evidence outside this checkout. Only reviewed field extracts and synthetic examples belong here.
